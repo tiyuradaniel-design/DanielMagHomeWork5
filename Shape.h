@@ -1,4 +1,6 @@
-#pragma once
+#ifndef SHAPE
+#define SHAPE
+
 #include "Point.h"
 #include "Canvas.h"
 #include <string>
@@ -30,3 +32,5 @@ private:
 	std::string _name;
 	std::string _type;
 };
+
+#endif
