@@ -1,6 +1,7 @@
 #include "Triangle.h"
 #include "Polygon.h"
 #include <string>
+#include <iostream>
 
 class Triangle : public Polygon
 {
@@ -10,12 +11,14 @@ public:
 	Triangle(Point a, Point b, Point c, std::string type, std::string name)
 		: Polygon(type, name)
 	{
-		if ((b.getX() - a.getX()) * (c.getY() - a.getY()) - (b.getY() - a.getY()) * (c.getX() - a.getX()) != 0.0)
+		if (!((b.getX() - a.getX()) * (c.getY() - a.getY()) - (b.getY() - a.getY()) * (c.getX() - a.getX()) != 0.0))
 		{
-			this->_points.push_back(a);
-			this->_points.push_back(b);
-			this->_points.push_back(c);
+			std::cout << "Error: The three points are collinear." << std::endl;
+			exit(1);
 		}
+		this->_points.push_back(a);
+		this->_points.push_back(b);
+		this->_points.push_back(c);
 	}
 
 	// Destructor

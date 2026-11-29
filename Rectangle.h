@@ -1,4 +1,5 @@
-#pragma once
+#ifndef RECTANGLE
+#define RECTANGLE
 #include "Polygon.h"
 
 
@@ -21,7 +22,11 @@ namespace myShapes
 		void clearDraw(const Canvas& canvas) override;
 
 		// override functions if need (virtual + pure virtual)
+		double getArea() override;
+		double getPerimeter() override;
+		void move(Point other) override;
 
 		// Add Fields if necessary
 	};
-}
+};
+#endif
