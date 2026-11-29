@@ -1,6 +1,8 @@
 #include "Menu.h"
 
-void main()
+int main()
 {
-	// Menu
+    Menu menu;
+    menu.displayMenu();
+    return 0;
 }

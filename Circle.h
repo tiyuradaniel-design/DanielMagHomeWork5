@@ -29,9 +29,9 @@ public:
 
 	// add fields
 	// override functions if need (virtual + pure virtual)
-	virtual	double getArea() = 0;
-	virtual double getPerimeter() = 0;
-	virtual void move(Point other) = 0;
+	double getArea();
+	double getPerimeter();
+	void move(Point other);
 
 };
 

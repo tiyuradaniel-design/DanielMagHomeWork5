@@ -1,19 +1,32 @@
-#pragma once
+#ifndef MENU
+#define MENU
+
+#include "Menu.h"
 #include "Shape.h"
 #include "Canvas.h"
 #include <vector>
+#include <iostream>
+#include <string>
+#include "Triangle.h"
+#include "Circle.h"
+#include "Arrow.h"
+#include "Rectangle.h"
 
 class Menu
 {
 public:
-
 	Menu();
 	~Menu();
 
-	// more functions..
+	void displayMenu();
 
-private: 
+private:
 	Canvas _canvas;
-	// define a vector that contains the shapes
+	std::vector<Shape*> _shapes;
+
+	void printAllShapes();
+	void addShape();
+	void clearAllShapes();
 };
 
+#endif
