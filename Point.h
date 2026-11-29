@@ -1,7 +1,13 @@
-#define 
+#ifndef POINT
+#define POINT
+
+#include <iostream>
 
 class Point
 {
+private:
+	double _x;
+	double _y;
 public:
 
 	// Constructors
@@ -22,3 +28,5 @@ public:
 	// Methods
 	double distance(Point& other);
 };
+
+#endif
