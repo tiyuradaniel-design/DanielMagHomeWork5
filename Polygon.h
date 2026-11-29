@@ -1,4 +1,5 @@
-#pragma once
+#ifndef POLYGON
+#define POLYGON
 
 #include "Shape.h"
 #include <vector>
@@ -17,9 +18,11 @@ public:
 
 	// Getters
 	std::vector<Point> getPoints();
-
+	double getPerimeter() override;
+	void move(Point other) override;
 	// override functions if need (virtual + pure virtual)
 
 protected:
 	std::vector<Point> _points;
 };
+#endif
