@@ -1,4 +1,5 @@
-#pragma once
+#ifndef ARROW
+#define ARROW
 #include "Shape.h"
 
 class Arrow : public Shape
@@ -25,3 +26,4 @@ private:
 	Point _source;
 	Point _destination;
 };
+#endif
