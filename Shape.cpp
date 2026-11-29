@@ -33,7 +33,11 @@ public:
 	virtual double getArea() = 0;
 	virtual double getPerimeter() = 0;
 	virtual void move(Point other) = 0; // add the Point to all the points of shape
-	virtual void printDetails() = 0;
+	void printDetails()
+	{
+		std::cout << "Shape Name: " << this->_name << std::endl;
+		std::cout << "Shape Type: " << this->_type << std::endl;
+	}
 
 	virtual void draw(const Canvas& canvas) = 0;
 	virtual void clearDraw(const Canvas& canvas) = 0;

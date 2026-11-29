@@ -1,4 +1,5 @@
-#pragma once
+#ifndef CIRCLE
+#define CIRCLE
 
 #include "Shape.h"
 #include "Point.h"
@@ -7,6 +8,9 @@
 
 class Circle : public Shape
 {
+private:
+	Point _center;
+	double _radius;
 public:
 
 	// Constructor
@@ -27,3 +31,5 @@ public:
 	// override functions if need (virtual + pure virtual)
 
 };
+
+#endif

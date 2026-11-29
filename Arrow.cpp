@@ -26,15 +26,27 @@ public:
 	{
 		return this->_destination;
 	}
-
+	double getArea() override
+	{
+		return 0;
+	}
+	double getPerimeter() override
+	{
+		return this->_source.distance(this->_destination);
+	}
+	void move(Point other) override // add the Point to all the points of shape
+	{
+		this->_source += other;
+		this->_destination += other;
+	}
 	// Methods
 	void draw(const Canvas& canvas) override
 	{
-		canvas.draw_arrow(_source, _destination);
+		canvas.draw_arrow(this->_source, this->_destination);
 	}
 	void clearDraw(const Canvas& canvas) override
 	{
-		canvas.clear_arrow(_source, _destination);
+		canvas.clear_arrow(this->_source, this->_destination);
 	}
 
 	// override functions if need (virtual + pure virtual)
@@ -53,5 +65,3 @@ void Arrow::clearDraw(const Canvas& canvas)
 {
 	canvas.clear_arrow(_source, _destination);
 }
-
-
